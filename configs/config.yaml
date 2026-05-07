@@ -1,0 +1,20 @@
+project:
+  name: gptq-benchmark
+  description: GPTQ quantization benchmarking study
+
+models:
+  - llama-2-7b
+  - llama-3-8b
+
+quantization:
+  methods:
+    - gptq
+    - awq
+  bit_widths:
+    - 4
+    - 3
+
+evaluation:
+  datasets:
+    - wikitext-2
+    - c4

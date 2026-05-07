@@ -1,0 +1,13 @@
+# Install torch separately (CUDA 12.1) before this file.
+transformers==4.46.3
+accelerate==1.1.1
+datasets==3.1.0
+gptqmodel==1.7.0
+autoawq==0.2.7
+sentencepiece==0.2.0
+protobuf==5.28.3
+tqdm==4.67.1
+pandas==2.2.3
+matplotlib==3.9.2
+python-dotenv==1.0.1
+huggingface_hub==0.26.2
